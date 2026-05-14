@@ -1,5 +1,9 @@
 # golem
 
+[![CI](https://github.com/rhajizada/golem/actions/workflows/ci.yml/badge.svg)](https://github.com/rhajizada/golem/actions/workflows/ci.yml)
+![Go](https://img.shields.io/badge/Go-1.26+-blue.svg)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+
 Typed Go client for Minecraft Java RCON built on top of `github.com/gorcon/rcon`.
 
 ## Compatibility
